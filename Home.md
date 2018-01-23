@@ -1,5 +1,3 @@
-ConnectWise-Automate-Meltdown-and-Spectre-Detection-Scripts
-
 The goal of these scripts is to automate the download and update of HP drivers. At the moment tests have been done on workstations running Windows 8.1 and Windows 10 and soon 7.
 I've created five scripts at the moment. 
 1) Install HP Softpaq Download Manager
